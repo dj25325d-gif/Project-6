@@ -227,12 +227,6 @@ It highlights strong understanding of:
 
 ---
 
-## 📜 License
-
-MIT License
-
----
-
 ## 👤 Author
 
 Developed as part of a Python portfolio focused on building real-world applications using file handling and OOP principles.
